@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Dead Reckoning</title>
+<meta name="description" content="A commonplace book">
+<link rel="stylesheet" href="../static/style.css">
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<script>
+if (location.protocol === "file:") document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  var h = a && a.getAttribute("href");
+  if (h && !/^[a-z]+:|^#/i.test(h) && /\/$/.test(h.split("#")[0])) a.setAttribute("href", h.replace(/\/(#|$)/, "/index.html$1"));
+});
+</script>
+</head>
+<body class="">
+
+<header class="site">
+<a class="name" href="../">Dead Reckoning</a>
+<nav aria-label="Site">
+<a href="../themes/">Themes</a>
+<a href="../sources/">Sources</a>
+<a href="../journeys/">Journeys</a>
+<a href="../index/">Index</a>
+<a href="../about/">About</a>
+</nav>
+</header>
+<main>
+<article class="note"><header><h1>About</h1></header><div class="prose"><h2 id="what-this-is">What this is</h2>
+<p>A commonplace book: passages I copied, what I made of them, and the ideas that kept
+coming back, organized by idea rather than by reading list. Sources feed themes.
+The themes are the point.</p>
+<h2 id="why-dead-reckoning">Why "Dead Reckoning"</h2>
+<p>Dead reckoning is how a navigator works out a position with no fix from outside:
+a known starting point, a heading, a speed, and the time elapsed. You figure out
+where you are from where you have been. The errors add up, so you check against
+landmarks whenever you can.</p>
+<p>That is how I think about learning without a teacher. This book is the log I keep
+to take my bearings.</p>
+<h2 id="how-it-is-made">How it is made</h2>
+<p>I write in plain markdown. A small script turns it into these pages. Nothing here
+tracks you, and the site makes no outside requests.</p>
+<h2 id="elsewhere">Elsewhere</h2>
+<p>Work, the workshop, and the boat live on my <a href="https://www.1oca1host.com/">main site</a>.</p></div></article>
+</main>
+<footer class="site">
+<p>Views are my own and do not represent my employer.</p>
+<p><a href="https://www.1oca1host.com/">1oca1host.com</a></p>
+</footer>
+
+</body>
+</html>

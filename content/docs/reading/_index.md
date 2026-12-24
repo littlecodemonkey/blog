@@ -1,4 +1,0 @@
----
-bookFlatSection: true
-title: "Reading"
----

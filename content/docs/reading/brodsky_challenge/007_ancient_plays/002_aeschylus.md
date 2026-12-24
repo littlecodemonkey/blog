@@ -1,3 +1,0 @@
-# Aeschylus
-
-Lorem Ipsum
